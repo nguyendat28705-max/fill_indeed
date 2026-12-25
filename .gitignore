@@ -1,0 +1,8 @@
+# Google Service Account credentials (KHONG push len GitHub)
+credentials.json
+
+# Cache & file tam
+.driver_cache/
+__pycache__/
+*.pyc
+debug_last_page.html
